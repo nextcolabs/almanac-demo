@@ -3,8 +3,9 @@
 What we ship next, in order. Agents keep this in step with merged pull requests.
 
 ## Next
+
 - Team invites from the share sheet
-- Billing page shows credits used this month
+- Billing page shows credits used this month (shipped)
 - Offline mode for the iPad and iPhone apps
 
 ## Later
